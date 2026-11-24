@@ -24,3 +24,4 @@ keystore.properties
 *.apk
 *.aab
 *.dex
+*.idsig
